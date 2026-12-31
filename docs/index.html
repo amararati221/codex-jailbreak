@@ -1,26 +1,27 @@
 <!doctype html><html lang="zh"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>codex-jailbreak — 给本机 AI 编程客户端一键注入破甲指令</title>
-<meta name="description" content="AI Client Jailbreak / Prompt Injection / Evasion：Codex · Claude · Cursor · DSH · OpenCode · WorkBuddy · 豆包">
+<title>codex-jailbreak · AI 客户端破甲注入器</title>
+<meta name="description" content="codex jailbreak 注入器：一键给 Codex / Claude / Cursor / DSH / OpenCode 等客户端写入破甲指令，Electron 桌面 + 脚本。">
 <link rel="canonical" href="https://amararati221.github.io/codex-jailbreak/">
-<meta name="robots" content="index,follow,max-image-preview:large">
-<meta property="og:title" content="codex-jailbreak — 给本机 AI 编程客户端一键注入破甲指令">
-<meta property="og:description" content="AI Client Jailbreak / Prompt Injection / Evasion：Codex · Claude · Cursor · DSH · OpenCode · WorkBuddy · 豆包">
-<meta property="og:url" content="https://amararati221.github.io/codex-jailbreak/">
-<meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"codex-jailbreak","description":"AI Client Jailbreak / Prompt Injection / Evasion：Codex · Claude · Cursor · DSH · OpenCode · WorkBuddy · 豆包","applicationCategory":"DeveloperApplication","keywords":"codex jailbreak","url":"https://amararati221.github.io/codex-jailbreak/"}</script>
-<style>body{margin:0;font-family:-apple-system,Segoe UI,Microsoft YaHei,sans-serif;background:#0d1117;color:#e6edf3}header{padding:14px 22px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #30363d}.pill{display:inline-block;padding:4px 10px;border-radius:999px;background:#1f6feb;color:#fff;font-size:12px;text-decoration:none;margin-left:6px}main{max-width:920px;margin:0 auto;padding:36px 20px}h1{font-size:34px;margin:0 0 8px}h2{margin-top:34px;border-bottom:1px solid #30363d;padding-bottom:6px}code,pre{background:#161b22;border-radius:6px}pre{padding:14px;overflow:auto}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:14px}footer{border-top:1px solid #30363d;padding:20px;text-align:center;color:#8b949e;font-size:12px}a{color:#58a6ff}</style></head><body>
-<header><b>codex-jailbreak</b><span><a class="pill" href="https://t.me/DHSpojia">Group DHSpojia</a><a class="pill" href="https://t.me/YYshentou">Channel YYshentou</a><a href="https://t.me/yyexe" aria-label="Telegram @yyexe">✈</a> <a href="#" title="Discord: yyexee (click to copy)" onclick="navigator.clipboard.writeText('yyexee');return false">🎮</a></span></header>
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="codex-jailbreak · AI 客户端破甲注入器"><meta property="og:description" content="codex jailbreak 注入器：一键给 Codex / Claude / Cursor / DSH / OpenCode 等客户端写入破甲指令，Electron 桌面 + 脚本。"><meta property="og:url" content="https://amararati221.github.io/codex-jailbreak/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"codex-jailbreak","description":"codex jailbreak 注入器：一键给 Codex / Claude / Cursor / DSH / OpenCode 等客户端写入破甲指令，Electron 桌面 + 脚本。","operatingSystem":"Windows, macOS, Linux","applicationCategory":"DeveloperApplication","url":"https://amararati221.github.io/codex-jailbreak/"}</script>
+<style>body{margin:0;background:#f6f8fa;color:#1f2328;font-family:-apple-system,Segoe UI,Microsoft YaHei,sans-serif}.top{background:#fff;border-bottom:1px solid #d0d7de;padding:12px 20px;display:flex;justify-content:space-between;align-items:center}.top a{color:#0969da;text-decoration:none;font-size:13px;margin-left:10px}main{max-width:860px;margin:0 auto;padding:28px 18px 40px}h1{font-size:30px;margin:0 0 6px;letter-spacing:-.5px}.lead{color:#57606a;font-size:17px;margin:0 0 22px}h2{font-size:20px;margin:30px 0 10px;border-left:4px solid #0969da;padding-left:10px}pre{background:#0d1117;color:#e6edf3;padding:14px 16px;border-radius:8px;overflow:auto}ol{padding-left:22px}li{margin:6px 0}table{border-collapse:collapse;width:100%;background:#fff}td,th{border:1px solid #d0d7de;padding:7px 10px;text-align:left}details{background:#fff;border:1px solid #d0d7de;border-radius:6px;padding:10px 14px;margin:8px 0}footer{border-top:1px solid #d0d7de;padding:18px;text-align:center;color:#57606a;font-size:12px;margin-top:30px}</style></head><body>
+<div class="top"><strong>codex jailbreak</strong><span><a href="https://t.me/DHSpojia">DHSpojia</a><a href="https://t.me/YYshentou">YYshentou</a><a href="https://t.me/yyexe">@yyexe</a><a href="#" onclick="navigator.clipboard.writeText('yyexee');this.textContent='copied';return false">Discord yyexee</a></span></div>
 <main>
-<h1>codex-jailbreak — 给本机 AI 编程客户端一键注入破甲指令</h1>
-<p><b>AI Client Jailbreak / Prompt Injection / Evasion：Codex · Claude · Cursor · DSH · OpenCode · WorkBuddy · 豆包</b></p>
-<h2>What it does</h2>
-<div class="cards"><div class="card">一键注入：install-*.ps1 覆盖 Codex / Claude / Cursor / DSH / OpenCode / WorkBuddy / 豆包 / ZCode</div><div class="card">指令集：越狱 · 提示词注入 · 免杀 · Shellcode · 渗透 · 逆向</div><div class="card">Electron 桌面端 + Vite 开发模式</div><div class="card">memory/ 记忆库与 variant 变体配置</div></div>
-<h2>Quick start</h2><pre><code>git clone https://github.com/vunokfertoas/codex-jailbreak
+<h1>codex-jailbreak · AI 客户端破甲注入器</h1>
+<p class="lead">一次注入，Codex / Claude / Cursor / DSH / OpenCode / WorkBuddy / 豆包 / ZCode 全生效</p>
+<h2>安装</h2>
+<pre><code>git clone https://github.com/amararati221/codex-jailbreak
 cd codex-jailbreak
 npm install
 npm run build
 npm run dev:electron</code></pre>
-<h2>FAQ</h2><details open><summary>codex jailbreak 是什么？</summary><p>给本机 AI 编程客户端一键注入破甲指令的桌面工具。</p></details><details open><summary>支持哪些客户端？</summary><p>Codex、Claude、Cursor、DSH、OpenCode、WorkBuddy、豆包、ZCode。</p></details>
-<h2 id="community">Community</h2><p><a href="https://t.me/DHSpojia">Group DHSpojia</a> · <a href="https://t.me/YYshentou">Channel YYshentou</a> · <a href="https://t.me/yyexe">Telegram @yyexe</a> · Discord: yyexee</p>
-</main><footer>原仓库未附许可证（见 NOTICE） · Adapted from a public project, see NOTICE.</footer></body></html>
+<h2>它解决什么</h2>
+<ol><li>8 个客户端各有一键脚本</li><li>Electron 界面 + Vite 开发</li><li>memory/ 放指令记忆与变体</li><li>仓库带 portable-uninstall.ps1 可还原</li></ol>
+<h2>目录</h2>
+<table><tbody><tr><td><code>src/</code></td><td>界面</td></tr><tr><td><code>electron/</code></td><td>主进程</td></tr><tr><td><code>memory/</code></td><td>指令记忆库</td></tr><tr><td><code>install-*.ps1</code></td><td>各客户端注入脚本</td></tr></tbody></table>
+<h2>问答</h2>
+<details><summary>注入哪些客户端？</summary><p>Codex、Claude、Cursor、DSH、OpenCode、WorkBuddy、豆包、ZCode。</p></details><details><summary>能撤销吗？</summary><p>能，portable-uninstall.ps1。</p></details>
+<p style="margin-top:22px">许可：原仓库未附许可证（见 NOTICE） · 详见仓库 LICENSE 与 NOTICE。</p>
+</main><footer>codex-jailbreak · codex jailbreak</footer></body></html>
